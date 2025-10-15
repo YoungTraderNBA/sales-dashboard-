@@ -1,0 +1,31 @@
+# Sales Dashboard
+This project shows how to visualize business performance using *Power BI* and *Python (Matplotlib / Plotly)*.  
+It tracks key sales metrics such as total revenue, product performance, and regional trends.
+
+## Objectives
+- Load and transform raw sales data
+- Create visual reports for management
+- Track KPIs like revenue, profit, and sales by region
+- Build an interactive dashboard
+
+## Tools & Libraries
+- Power BI / Tableau
+- Python
+- Pandas
+- Plotly / Matplotlib
+- Excel (for preprocessing)
+
+## Example Workflow
+1. Import and clean raw sales data  
+2. Create summary tables (e.g., by product, by region)  
+3. Build Power BI visualizations
+4. Export interactive dashboard
+
+## About Me
+Hi, I’m *Sylvester Ugoh (YoungTraderNBA)* — a data scientist and accountant in training.  
+I love transforming numbers into insights that drive business decisions.
+
+## Contact
+- GitHub: [@YoungTraderNBA](https://github.com/YoungTraderNBA)
+- LinkedIn: (www.linkedin.com/in/sylvester-ugoh-920bb21a6)
+- Email: (sylvesterchidiebube@gmail.com)
